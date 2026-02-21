@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes - Emmanuel Dance Academy</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="classes.html">Classes</a></li>
+            <li><a href="payment.html">Payment</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h1>Choose Your Class</h1>
+        <div class="class-grid">
+            <div class="class-card">
+                <h2>Ballet</h2>
+                <p>Classic training for all levels. Wednesdays 6-7pm.</p>
+                <button onclick="selectClass('Ballet')">Select Class</button>
+            </div>
+            <div class="class-card">
+                <h2>Hip-Hop</h2>
+                <p>Street dance and grooves. Fridays 4-5pm.</p>
+                <button onclick="selectClass('Hip-Hop')">Select Class</button>
+            </div>
+            <div class="class-card">
+                <h2>Contemporary</h2>
+                <p>Modern expression and improvisation. Saturdays 10-11am.</p>
+                <button onclick="selectClass('Contemporary')">Select Class</button>
+            </div>
+        </div>
+        <p id="selected" style="text-align:center; margin-top:2rem;"></p>
+        <button onclick="window.location.href='payment.html'" style="display:none;" id="proceed">Proceed to Payment</button>
+    </main>
+    
+    <script>
+        function selectClass(className) {
+            document.getElementById('selected').innerHTML = `You selected: ${className}`;
+            document.getElementById('proceed').style.display = 'block';
+        }
+    </script>
+    
+    <footer>
+        <p>Emmanuel Dance Academy | Brisbane, Australia | Contact: info@emmanueldance.au | (07) 123-4567</p>
+    </footer>
+</body>
+</html>
